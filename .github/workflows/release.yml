@@ -62,13 +62,13 @@ jobs:
           set -euo pipefail
           sha256sum --check SHA256.txt
           cat > "$RUNNER_TEMP/notes.md" <<'NOTES'
-          **[Download the QuickLook plugin](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases/download/TAG/QuickLook.Plugin.PureRef.qlplugin)** · [简体中文说明](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/blob/TAG/README.zh-CN.md)
+          **[下载插件](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases/download/TAG/QuickLook.Plugin.PureRef.qlplugin)** · [中文说明](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/blob/TAG/README.md) · [更新记录](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/blob/TAG/CHANGELOG.md)
+
+          在资源管理器中选中下载的 `.qlplugin` 文件，按 **空格键**，点击 **安装**，然后重启 QuickLook。选中 `.pur` 文件，按 **空格键** 预览。
+
+          **[Download the plugin](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases/download/TAG/QuickLook.Plugin.PureRef.qlplugin)** · [English guide](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/blob/TAG/README.en.md)
 
           Select the `.qlplugin` file in File Explorer, press **Space**, choose **Install**, then restart QuickLook. Select a `.pur` board and press **Space** to preview it.
-
-          在资源管理器中选中下载的 `.qlplugin` 文件，按**空格键**安装，重启 QuickLook。再选中 `.pur` 文件，按空格键预览。
-
-          [Changes / 更新记录](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/blob/TAG/CHANGELOG.md)
           NOTES
           sed -i "s/TAG/$GITHUB_REF_NAME/g" "$RUNNER_TEMP/notes.md"
           gh release create "$GITHUB_REF_NAME" QuickLook.Plugin.PureRef.qlplugin SHA256.txt \

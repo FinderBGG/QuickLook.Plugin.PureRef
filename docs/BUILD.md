@@ -37,4 +37,4 @@ git push origin "v$version"
 
 Only a tag matching the metadata version can publish a GitHub Release. The assets are `QuickLook.Plugin.PureRef.qlplugin` and `SHA256.txt`. The stable filename keeps the download link in both READMEs current. Existing published tags and releases are left intact.
 
-[English guide](../README.md) · [简体中文](../README.zh-CN.md) · [Rendering notes in Chinese](../FORMAT.md)
+[简体中文](../README.md) · [English guide](../README.en.md) · [Rendering notes in Chinese](../FORMAT.md)

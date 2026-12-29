@@ -1,44 +1,42 @@
-# PureRef for QuickLook
+# QuickLook 的 PureRef 预览插件
 
-**English** · [简体中文](README.zh-CN.md)
+**简体中文** · [English](README.en.md)
 
-Select a `.pur` file in Windows File Explorer and press **Space** to see the board. Zoom in to check a reference, pan across a group, or copy the entire preview. You can leave PureRef closed.
+在 Windows 资源管理器中选中 `.pur` 文件，按 **空格键** 即可预览整张画布。无需启动 PureRef，就能放大查看细节、拖动画布或复制整张预览图。
 
-**[Download the plugin](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases/latest/download/QuickLook.Plugin.PureRef.qlplugin)** · [All releases](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases) · [What’s new](CHANGELOG.md)
+**[下载插件](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases/latest/download/QuickLook.Plugin.PureRef.qlplugin)** · [全部版本](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases) · [更新记录](CHANGELOG.md)
 
-![A PureRef board with three landscape illustrations and a color palette in QuickLook](docs/preview.png)
+## 安装
 
-## Install in a minute
+1. 安装并启动 [QuickLook Windows 版](https://github.com/QL-Win/QuickLook/releases/latest)。预览时无需安装 PureRef。
+2. 点击上方下载链接，保存 **QuickLook.Plugin.PureRef.qlplugin**，无需解压。
+3. 在资源管理器中选中这个文件，按 **空格键**，点击 **安装**，然后重启 QuickLook。
+4. 选中支持的 `.pur` 文件，按 **空格键** 预览，再按一次即可关闭。
 
-1. Install and start [QuickLook for Windows](https://github.com/QL-Win/QuickLook/releases/latest). The plugin works without PureRef installed.
-2. Download **QuickLook.Plugin.PureRef.qlplugin** above. Leave the file as it is.
-3. In File Explorer, select the downloaded file and press **Space**. Choose **Install**, then restart QuickLook.
-4. Select any supported `.pur` board and press **Space**. Press **Space** again to close it.
+升级时重复第 2、3 步即可。如需回退，可以在对应版本发布页的 **Assets** 中下载旧版 `.qlplugin`。
 
-To update, repeat steps 2 and 3 with the latest plugin. For an older version, choose the `.qlplugin` file under **Assets** on its release page.
+## 常用操作
 
-## Explore a board
-
-| What you want to do | How |
+| 想做什么 | 操作 |
 | --- | --- |
-| See a detail | Scroll over it. The visible images sharpen as you zoom in. |
-| Move around | Drag with the left mouse button while zoomed in. |
-| Fit the whole board | Double-click the canvas. |
-| Copy a transparent preview | Click **Copy preview** in the upper right. It copies the full board, even when zoomed, up to 2048 px on the longer side. |
-| Check the board size or skipped items | Hover over **Board info**. Click to pin it, then click again or press on the canvas to dismiss. |
-| See light or dark artwork more clearly | Click **Switch background**. The board and the copied image stay unchanged. |
+| 查看细节 | 将鼠标移到目标位置，滚动滚轮。放大后会自动补充可见区域的细节。 |
+| 移动画布 | 放大后，按住鼠标左键拖动。 |
+| 恢复整板视图 | 双击画布。 |
+| 复制透明预览图 | 点击右上角的 **复制预览图**。放大后仍复制整张画布，长边最多 2048 像素。 |
+| 查看画布尺寸和跳过的内容 | 悬停在 **画布信息** 上。点击可固定，再点一次或按下画布即可收起。 |
+| 看清过亮或过暗的素材 | 点击 **切换背景**。切换只影响预览，不改变文件和复制结果。 |
 
-The plugin follows QuickLook’s display language. Chinese locales use Simplified Chinese. All other locales use English. Your notes and file names stay in their original language.
+插件跟随 QuickLook 的显示语言。中文环境使用简体中文，其他语言环境使用英语。画布里的文字和文件名保持原样。
 
-## File support
+## 文件支持
 
-- **PureRef 2.1 and compatible 2.0 boards** support embedded images, groups, cropping, transparency, notes, backgrounds and common drawing strokes. Tested with QuickLook 4.5.0 on 64-bit Windows.
-- **Large boards** may show a saved thumbnail first. If loading stops there, copying uses that thumbnail. Save a fresh copy in PureRef if the file is from an older version.
-- **Linked images** are skipped. Embed them in PureRef and save the board to include them in the preview. The plugin reads the board locally and leaves it unchanged.
-- **Precise layout and export** belong in PureRef. Fonts, complex text and some drawing effects may look different. The title shows the board’s extent in scene units.
+- **PureRef 2.1 和结构兼容的 2.0 画布**支持内嵌图片、分组、裁剪、透明度、文字、背景色框和常用手绘笔画。已在 64 位 Windows 和 QuickLook 4.5.0 上测试。
+- **大画布**可能先显示文件自带的缩略图。如果最后只显示缩略图，复制的也是这张缩略图。旧版文件可以先用新版 PureRef 另存一份再试。
+- **外链图片**会跳过。需要预览时，请先在 PureRef 中嵌入图片并保存。插件在本机只读打开画布，不访问外链。
+- **精确排版和导出**请使用 PureRef。字体、复杂文字和部分笔画效果可能有差异。标题栏尺寸表示画布在场景中的范围。
 
-If Space does nothing, check that QuickLook is running and try previewing a PNG. If only one board fails, [report the issue](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/issues) with the QuickLook and PureRef versions and the steps to reproduce. Please omit private artwork.
+按空格没有反应时，先确认 QuickLook 已启动，再试试预览 PNG。若只有某个画布无法预览，欢迎[提交问题](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/issues)，附上 QuickLook、PureRef 的版本和复现步骤。请勿上传私人素材。
 
-[Build and test](docs/BUILD.md) · [MIT license](LICENSE) · [Open Sans license](Fonts/LICENSE)
+[构建与测试](docs/BUILD.md) · [读取和绘制说明](FORMAT.md) · [MIT 许可](LICENSE) · [Open Sans 字体许可](Fonts/LICENSE)
 
-An independent community plugin for [QuickLook](https://github.com/QL-Win/QuickLook) and [PureRef](https://www.pureref.com/).
+本项目是为 [QuickLook](https://github.com/QL-Win/QuickLook) 和 [PureRef](https://www.pureref.com/) 开发的独立社区插件。
