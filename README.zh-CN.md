@@ -6,6 +6,8 @@
 
 **[下载插件](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases/latest/download/QuickLook.Plugin.PureRef.qlplugin)** · [全部版本](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases) · [更新记录](CHANGELOG.md)
 
+![在 QuickLook 窗口中预览包含三幅风景插画和一组配色的 PureRef 画布](docs/preview.png)
+
 ## 安装
 
 1. 安装并启动 [QuickLook Windows 版](https://github.com/QL-Win/QuickLook/releases/latest)。预览时无需安装 PureRef。

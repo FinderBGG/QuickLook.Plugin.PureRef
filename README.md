@@ -6,6 +6,8 @@ Select a `.pur` file in Windows File Explorer and press **Space** to see the boa
 
 **[Download the plugin](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases/latest/download/QuickLook.Plugin.PureRef.qlplugin)** · [All releases](https://github.com/FinderBGG/QuickLook.Plugin.PureRef/releases) · [What’s new](CHANGELOG.md)
 
+![A PureRef board with three landscape illustrations and a color palette in QuickLook](docs/preview.png)
+
 ## Install in a minute
 
 1. Install and start [QuickLook for Windows](https://github.com/QL-Win/QuickLook/releases/latest). The plugin works without PureRef installed.
